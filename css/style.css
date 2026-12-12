@@ -1,0 +1,46 @@
+/* ===== 색상 변수 (Figma 색상) ===== */
+:root {
+  --paper: #faf9f6;    /* 배경 */
+  --soft: #efeee9;     /* 연한 배경 (푸터) */
+  --ink: #242923;      /* 기본 글자 */
+  --muted: #72756e;    /* 보조 글자 */
+  --line: #dadcd4;     /* 선 */
+  --accent: #3d493a;   /* 버튼 */
+  --on-accent: #ffffff; /* 버튼 글자 */
+}
+
+/* 다크 모드 : body에 dark-mode 클래스가 붙으면 변수 값만 바뀜 */
+body.dark-mode {
+  --paper: #1f231e;
+  --soft: #2a2f29;
+  --ink: #eceee8;
+  --muted: #a3a69e;
+  --line: #3a3f38;
+  --accent: #c9d3c4;
+  --on-accent: #1f231e;
+}
+
+/* ===== 공통 ===== */
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  line-height: 1.7;
+  color: var(--ink);
+  background-color: var(--paper);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 190px;
+  height: 48px;
+  font-size: 13px;
+  color: var(--on-accent);
+  background-color: var(--accent);
+  transition: opacity 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
