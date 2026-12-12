@@ -124,3 +124,42 @@ body.dark-mode .theme-btn {
 body.dark-mode .theme-btn::after {
   transform: translateX(20px);
 }
+
+/* ===== 푸터 ===== */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 48px 96px;
+  color: var(--muted);
+  background-color: var(--soft);
+  transition: background-color 0.3s;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 440px;
+  font-size: 13px;
+}
+
+.footer-brand img {
+  width: 112px;
+}
+
+.copyright {
+  font-size: 10px;
+}
+
+.footer-info {
+  display: flex;
+  flex-direction: column;
+  width: 560px;
+  font-size: 12px;
+}
+
+.footer-title {
+  margin-bottom: 14px;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+}
