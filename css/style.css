@@ -44,3 +44,45 @@ body {
 .btn:hover {
   opacity: 0.8;
 }
+
+/* ===== 헤더 ===== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 88px;
+  padding: 0 96px 0 24px;
+  background-color: var(--paper);
+  transition: background-color 0.3s;
+}
+
+/* 로고가 남은 공간을 차지해서 메뉴를 오른쪽으로 밀어냄 */
+.logo {
+  flex: 1;
+}
+
+.logo img {
+  width: 76px;
+}
+
+/* 햄버거 버튼은 반응형에서 보여줌 */
+.menu-btn {
+  display: none;
+}
+
+.gnb ul {
+  display: flex;
+  gap: 40px;
+}
+
+.gnb a {
+  font-size: 12px;
+  transition: color 0.3s;
+}
+
+.gnb a:hover {
+  color: var(--muted);
+}
