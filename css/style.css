@@ -302,3 +302,50 @@ body.dark-mode .theme-btn::after {
   font-size: 13px;
   text-decoration: underline;
 }
+
+/* ===== 선물 세트 ===== */
+.gift {
+  display: flex;
+  align-items: center;
+  gap: 126px;
+  padding: 120px 96px;
+}
+
+.gift-img {
+  width: 590px;
+  height: 570px;
+  object-fit: cover;
+}
+
+.gift-info {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 480px;
+}
+
+.gift .label {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.gift-title {
+  font-family: "Lora", serif;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.gift-sub {
+  font-size: 21px;
+}
+
+.gift-desc {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.gift-option {
+  font-size: 12px;
+  color: var(--muted);
+}
