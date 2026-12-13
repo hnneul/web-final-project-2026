@@ -349,3 +349,164 @@ body.dark-mode .theme-btn::after {
   font-size: 12px;
   color: var(--muted);
 }
+
+/* 문의하기 */
+.contact-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 86px 96px 72px;
+}
+
+.contact-intro .label {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.contact-title {
+  font-family: "Lora", serif;
+  font-size: 62px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.contact-intro .desc {
+  font-size: 15px;
+}
+
+.contact {
+  display: flex;
+  gap: 228px;
+  padding: 0 96px 96px;
+}
+
+.studio {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 460px;
+}
+
+.studio img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+}
+
+.studio h3 {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.studio p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* 문의 폼 */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  width: 560px;
+}
+
+.type-field {
+  border: none;
+}
+
+.type-field legend,
+.field label {
+  font-size: 12px;
+}
+
+.type-list {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.type-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 176px;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field input,
+.field textarea {
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+  background-color: var(--paper);
+}
+
+.field input {
+  height: 52px;
+}
+
+.field textarea {
+  height: 160px;
+  padding-top: 14px;
+}
+
+.form-note {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+/* 문의 완료 모달 */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 100;
+}
+
+.modal.open {
+  display: flex;
+}
+
+.modal-box {
+  position: relative;
+  width: 90%;
+  max-width: 480px;
+  padding: 32px;
+  background: var(--paper);
+  border-radius: 16px;
+}
+
+.modal-box h2 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.modal-box p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 20px;
+}
