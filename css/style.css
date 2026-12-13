@@ -599,7 +599,9 @@ body.dark-mode .theme-btn::after {
     display: block;
     width: 44px;
     height: 44px;
-    font-size: 13px;
+    padding-bottom: 6px;
+    font-size: 22px;
+    line-height: 1;
   }
 
   .gnb {
