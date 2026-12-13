@@ -581,3 +581,234 @@ body.dark-mode .theme-btn::after {
     flex: 1;
   }
 }
+
+/* 반응형 : 모바일 */
+@media (max-width: 767px) {
+  /* 헤더 */
+  .header {
+    gap: 16px;
+    height: 72px;
+    padding: 0 24px 0 16px;
+  }
+
+  .logo img {
+    width: 68px;
+  }
+
+  .menu-btn {
+    display: block;
+    width: 44px;
+    height: 44px;
+    font-size: 13px;
+  }
+
+  .gnb {
+    display: none;
+  }
+
+  /* 메뉴 열림 */
+  .gnb.open {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 24px 24px 32px;
+    background-color: var(--paper);
+  }
+
+  .gnb ul {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .gnb a {
+    font-size: 22px;
+  }
+
+  .theme {
+    font-size: 11px;
+  }
+
+  /* 히어로 */
+  .hero {
+    justify-content: center;
+    gap: 8px;
+    height: 260px;
+    padding: 20px 24px;
+  }
+
+  .hero-label {
+    font-size: 9px;
+  }
+
+  .hero-title {
+    font-size: 20px;
+    line-height: 1.15;
+  }
+
+  .hero-text {
+    font-size: 11px;
+  }
+
+  .hero .btn {
+    width: 132px;
+    height: 28px;
+    font-size: 9px;
+  }
+
+  /* 원데이 클래스 */
+  .oneday {
+    padding: 48px 24px;
+  }
+
+  .label {
+    font-size: 12px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .oneday-img {
+    height: 228px;
+    margin-top: 28px;
+  }
+
+  .oneday-steps {
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 28px;
+  }
+
+  .oneday-booking {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    margin-top: 28px;
+    font-size: 13px;
+  }
+
+  .oneday-booking .btn {
+    width: 100%;
+  }
+
+  /* 시그니처 향 */
+  .scent {
+    padding: 40px 24px;
+  }
+
+  .scent .label {
+    font-size: 10px;
+  }
+
+  .scent .title {
+    font-size: 34px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+
+  .scent-list {
+    gap: 16px;
+  }
+
+  .scent-card {
+    gap: 10px;
+  }
+
+  .scent-card img {
+    height: 235px;
+  }
+
+  .scent-card h3 {
+    font-size: 24px;
+  }
+
+  .scent-card p,
+  .scent-link {
+    font-size: 12px;
+  }
+
+  /* 선물 세트 */
+  .gift {
+    gap: 20px;
+    padding: 48px 24px;
+  }
+
+  .gift-img {
+    height: 250px;
+  }
+
+  .gift-info {
+    gap: 20px;
+  }
+
+  .gift-title {
+    font-size: 36px;
+  }
+
+  .gift-sub {
+    font-size: 18px;
+  }
+
+  .gift-desc {
+    font-size: 13px;
+  }
+
+  .gift-option {
+    font-size: 11px;
+  }
+
+  /* 문의하기 */
+  .contact-intro {
+    gap: 16px;
+    padding: 40px 24px 36px;
+  }
+
+  .contact-title {
+    font-size: 36px;
+  }
+
+  .contact-intro .desc {
+    font-size: 14px;
+  }
+
+  .contact {
+    padding: 0 24px 48px;
+  }
+
+  .studio {
+    display: none;
+  }
+
+  .contact-form {
+    gap: 24px;
+  }
+
+  .type-list {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* 푸터 */
+  .footer {
+    flex-direction: column;
+    gap: 16px;
+    padding: 28px 24px;
+  }
+
+  .footer-brand,
+  .footer-info {
+    width: 100%;
+  }
+
+  .footer-brand img {
+    width: 96px;
+  }
+
+  .footer-info {
+    font-size: 11px;
+  }
+}
