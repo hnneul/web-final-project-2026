@@ -510,3 +510,74 @@ body.dark-mode .theme-btn::after {
   right: 16px;
   font-size: 20px;
 }
+
+/* 반응형 : 태블릿 */
+@media (max-width: 1439px) {
+  .header {
+    padding: 0 48px 0 24px;
+  }
+
+  .hero {
+    height: 600px;
+    padding: 120px 48px 0;
+  }
+
+  .hero-title {
+    font-size: 72px;
+  }
+
+  .oneday,
+  .scent {
+    padding: 80px 48px;
+  }
+
+  .scent-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gift {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 48px;
+    padding: 80px 48px;
+  }
+
+  .gift-img {
+    width: 100%;
+    height: 440px;
+  }
+
+  .gift-info {
+    width: 100%;
+  }
+
+  .contact-intro {
+    padding: 72px 48px;
+  }
+
+  .contact {
+    flex-direction: column;
+    gap: 48px;
+    padding: 0 48px 80px;
+  }
+
+  .studio,
+  .contact-form {
+    width: 100%;
+  }
+
+  .type-item {
+    width: 100%;
+  }
+
+  .footer {
+    gap: 48px;
+    padding: 48px;
+  }
+
+  .footer-brand,
+  .footer-info {
+    flex: 1;
+  }
+}
