@@ -35,5 +35,5 @@ button {
 }
 
 address {
-  font-style: normal;
+  font-style: normal; /* address 기본 기울임 없앰 */
 }

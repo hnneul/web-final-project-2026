@@ -99,7 +99,7 @@ body {
   width: 44px;
   height: 24px;
   border-radius: 12px;
-  font-size: 0;
+  font-size: 0; /* 버튼 글자는 숨기고 스위치 모양만 보여줌 */
   background-color: var(--line);
 }
 
