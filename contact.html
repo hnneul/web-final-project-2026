@@ -52,7 +52,7 @@
           <legend>문의 유형 *</legend>
           <div class="type-list">
             <div class="type-item">
-              <input type="radio" id="type-class" name="type" value="class">
+              <input type="radio" id="type-class" name="type" value="class" checked>
               <label for="type-class">클래스 예약</label>
             </div>
             <div class="type-item">
@@ -69,21 +69,25 @@
         <div class="field">
           <label for="name">이름 *</label>
           <input type="text" id="name" name="name" placeholder="성함을 입력해 주세요">
+          <p class="msg">이름을 입력해 주세요.</p>
         </div>
 
-        <div class="field">
+        <div class="field email-field">
           <label for="email">이메일 *</label>
           <input type="email" id="email" name="email" placeholder="hello@example.com">
+          <p class="msg">올바른 이메일 형식으로 입력해 주세요.</p>
         </div>
 
         <div class="field">
           <label for="date">희망 날짜 *</label>
           <input type="text" id="date" name="date" placeholder="날짜를 선택해 주세요">
+          <p class="msg">희망 날짜를 선택해 주세요.</p>
         </div>
 
         <div class="field">
           <label for="message">문의 내용 *</label>
           <textarea id="message" name="message" rows="6" placeholder="희망 인원과 궁금한 점을 남겨주세요."></textarea>
+          <p class="msg">문의 내용을 입력해 주세요.</p>
         </div>
 
         <p class="form-note">입력한 정보는 문의 확인 용도로만 사용됩니다.</p>
@@ -115,5 +119,6 @@
     </div>
   </div>
   <script src="js/script.js"></script>
+  <script src="js/contact.js"></script>
 </body>
 </html>

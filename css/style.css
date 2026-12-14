@@ -460,6 +460,21 @@ body.dark-mode .theme-btn::after {
   padding-top: 14px;
 }
 
+.msg {
+  display: none;
+  font-size: 11px;
+  color: #ef4444;
+}
+
+.error input,
+.error textarea {
+  border-color: #ef4444;
+}
+
+.error .msg {
+  display: block;
+}
+
 .form-note {
   font-size: 11px;
   color: var(--muted);
