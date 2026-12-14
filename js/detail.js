@@ -39,3 +39,10 @@ fall('.petal-10', 3.285, 1.75, -65, -115, -65, 50, 47);
 tl.fromTo('.note-rose', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.65 }, 0.25);
 tl.fromTo('.note-jasmine', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.65 }, 1.55);
 tl.fromTo('.note-petal', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.65 }, 2.85);
+
+/* 모션 줄이기 */
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+if (reduce.matches) {
+  tl.progress(1);
+}
