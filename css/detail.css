@@ -1,0 +1,151 @@
+/* 향 상세 페이지에서만 쓰는 스타일이라 style.css와 분리 */
+
+/* 향 상세 */
+.detail {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  padding: 64px 96px;
+}
+
+/* 장면 */
+.detail-scene {
+  position: relative;
+  flex-shrink: 0;
+  width: 720px;
+  height: 540px;
+  overflow: hidden;
+}
+
+.detail-scene img {
+  position: absolute;
+}
+
+/* 재료 위치 */
+.rose-01 {
+  left: 12.5%;
+  top: 7.78%;
+  width: 26.39%;
+}
+
+.jasmine {
+  left: 65.28%;
+  top: 7.04%;
+  width: 26.39%;
+}
+
+.rose-02 {
+  left: 65%;
+  top: 59.81%;
+  width: 26.39%;
+}
+
+.petal-01 {
+  left: 13.19%;
+  top: 41.85%;
+  width: 8.61%;
+}
+
+.petal-02 {
+  left: 20.83%;
+  top: 52.04%;
+  width: 9.44%;
+}
+
+.petal-03 {
+  left: 10.42%;
+  top: 61.85%;
+  width: 9.03%;
+}
+
+.petal-04 {
+  left: 29.17%;
+  top: 73.15%;
+  width: 8.61%;
+}
+
+.petal-05 {
+  left: 78.47%;
+  top: 42.78%;
+  width: 9.03%;
+}
+
+.petal-06 {
+  left: 72.22%;
+  top: 52.41%;
+  width: 8.06%;
+}
+
+.petal-07 {
+  left: 15.56%;
+  top: 76.67%;
+  width: 8.06%;
+}
+
+.petal-08 {
+  left: 22.92%;
+  top: 84.81%;
+  width: 8.33%;
+}
+
+.petal-09 {
+  left: 35.42%;
+  top: 86.48%;
+  width: 7.64%;
+}
+
+.petal-10 {
+  left: 53.06%;
+  top: 5.19%;
+  width: 6.94%;
+}
+
+.bottle {
+  left: 11.39%;
+  top: 6.48%;
+  width: 78.22%;
+}
+
+/* 향 설명 */
+.detail-info {
+  width: 464px;
+}
+
+.detail .label {
+  font-size: 11px;
+}
+
+.detail .title {
+  margin-top: 20px;
+  font-family: "Lora", serif;
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.detail-sub {
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+.detail .desc {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.note-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.note-list h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.note-list p {
+  font-size: 13px;
+  color: var(--muted);
+}
