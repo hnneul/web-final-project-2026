@@ -1,3 +1,9 @@
+/* [라이브러리] Flatpickr 희망 날짜 달력 */
+flatpickr('#date', {
+  locale: 'ko',
+  minDate: 'today'
+});
+
 /* 문의 폼 검증 */
 const fields = document.querySelectorAll('.contact-form .field');
 const email = document.querySelector('#email');
