@@ -252,6 +252,79 @@
   width: 9.72%;
 }
 
+/* Musk 재료 위치 */
+.cotton-01 {
+  left: 9.65%;
+  top: 4.54%;
+  width: 27.78%;
+}
+
+.flower-01 {
+  left: 66.23%;
+  top: 6.44%;
+  width: 24.48%;
+}
+
+.moss-01 {
+  left: 9.72%;
+  top: 61.11%;
+  width: 17.76%;
+}
+
+.bark-01 {
+  left: 81.25%;
+  top: 44.07%;
+  width: 12.81%;
+}
+
+.cotton-02 {
+  left: 64.48%;
+  top: 62.78%;
+  width: 27.08%;
+}
+
+.bark-02 {
+  left: 69.44%;
+  top: 50.37%;
+  width: 9.72%;
+}
+
+.herb-01 {
+  left: 8.91%;
+  top: 40.37%;
+  width: 9.46%;
+}
+
+.herb-02 {
+  left: 18.51%;
+  top: 45.56%;
+  width: 8.12%;
+}
+
+.flower-02 {
+  left: 53.47%;
+  top: 4.63%;
+  width: 7.99%;
+}
+
+.flower-03 {
+  left: 22.22%;
+  top: 87.04%;
+  width: 7.92%;
+}
+
+.moss-02 {
+  left: 34.03%;
+  top: 85.19%;
+  width: 9.72%;
+}
+
+.bark-03 {
+  left: 29.17%;
+  top: 73.15%;
+  width: 9.1%;
+}
+
 /* 향 설명 */
 .detail-info {
   width: 464px;
