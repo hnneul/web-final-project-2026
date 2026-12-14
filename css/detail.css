@@ -179,6 +179,79 @@
   width: 9.72%;
 }
 
+/* Citrus 재료 위치 */
+.lemon-01 {
+  left: 9.03%;
+  top: 6.77%;
+  width: 27.78%;
+}
+
+.orange-01 {
+  left: 65.28%;
+  top: 60.64%;
+  width: 27.78%;
+}
+
+.leaf-01 {
+  left: 64.65%;
+  top: 5.42%;
+  width: 27.78%;
+}
+
+.orange-02 {
+  left: 10.36%;
+  top: 46.94%;
+  width: 9.15%;
+}
+
+.orange-03 {
+  left: 70.14%;
+  top: 50.37%;
+  width: 9.72%;
+}
+
+.peel-01 {
+  left: 9.86%;
+  top: 68.09%;
+  width: 13.89%;
+}
+
+.peel-02 {
+  left: 23.19%;
+  top: 81.75%;
+  width: 9.72%;
+}
+
+.leaf-02 {
+  left: 79.86%;
+  top: 41.11%;
+  width: 9.72%;
+}
+
+.leaf-03 {
+  left: 87.5%;
+  top: 50.37%;
+  width: 9.72%;
+}
+
+.seed-01 {
+  left: 53.47%;
+  top: 4.63%;
+  width: 7.15%;
+}
+
+.peel-03 {
+  left: 25.42%;
+  top: 49.49%;
+  width: 8.89%;
+}
+
+.orange-04 {
+  left: 35.42%;
+  top: 86.11%;
+  width: 9.72%;
+}
+
 /* 향 설명 */
 .detail-info {
   width: 464px;
