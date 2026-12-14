@@ -106,6 +106,79 @@
   width: 78.22%;
 }
 
+/* Woody 재료 위치 */
+.wood-01 {
+  left: 10.2%;
+  top: 5.56%;
+  width: 27.66%;
+}
+
+.driftwood-01 {
+  left: 67.08%;
+  top: 7.04%;
+  width: 22.85%;
+}
+
+.vetiver-01 {
+  left: 66.67%;
+  top: 59.26%;
+  width: 27.54%;
+}
+
+.sandalwood-01 {
+  left: 9.48%;
+  top: 42.78%;
+  width: 13.25%;
+}
+
+.sandalwood-02 {
+  left: 13.22%;
+  top: 60.28%;
+  width: 12.93%;
+}
+
+.cardamom-01 {
+  left: 52.78%;
+  top: 4.07%;
+  width: 8.89%;
+}
+
+.cardamom-02 {
+  left: 35.42%;
+  top: 87.96%;
+  width: 8.89%;
+}
+
+.cardamom-03 {
+  left: 78.47%;
+  top: 43.52%;
+  width: 7.71%;
+}
+
+.chip-01 {
+  left: 22.67%;
+  top: 53.84%;
+  width: 8.13%;
+}
+
+.chip-02 {
+  left: 11.79%;
+  top: 79.63%;
+  width: 7.95%;
+}
+
+.cardamom-04 {
+  left: 28.47%;
+  top: 73.15%;
+  width: 8.47%;
+}
+
+.chip-03 {
+  left: 71.53%;
+  top: 52.78%;
+  width: 9.72%;
+}
+
 /* 향 설명 */
 .detail-info {
   width: 464px;
