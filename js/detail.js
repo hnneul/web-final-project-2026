@@ -3,8 +3,6 @@
 /* [라이브러리] GSAP 재료 낙하 */
 const tl = gsap.timeline();
 
-gsap.set('.item', { opacity: 0 });
-
 function fall(item, start, time, x, y, rotation, width, height) {
   const xp = x / width * 100;
   const yp = y / height * 100;
