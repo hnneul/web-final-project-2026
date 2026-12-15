@@ -163,7 +163,7 @@ body.dark-mode .theme-btn::after {
 
 /* 히어로 */
 .hero {
-  display: flex;
+  display: flex; /* 모바일에서 내용을 세로 가운데 정렬 */
   flex-direction: column;
   gap: 28px;
   height: 750px;
@@ -274,7 +274,7 @@ body.dark-mode .theme-btn::after {
 }
 
 .scent-card {
-  display: flex;
+  display: flex; /* 줄 안에 놓이는 링크까지 세로로 쌓음 */
   flex-direction: column;
   gap: 12px;
   flex: 1;
@@ -443,7 +443,7 @@ body.dark-mode .theme-btn::after {
 }
 
 .field {
-  display: flex;
+  display: flex; /* label과 input을 세로로 쌓고 input을 칸 너비에 맞춤 */
   flex-direction: column;
   gap: 10px;
 }
