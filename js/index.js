@@ -1,7 +1,7 @@
 /* [라이브러리] GSAP 부드러운 스크롤 */
 gsap.registerPlugin(ScrollToPlugin);
 
-const links = document.querySelectorAll('.gnb a, .hero .btn');
+const links = document.querySelectorAll('a[href^="#"]');
 
 links.forEach(function (link) {
   link.addEventListener('click', function (e) {
