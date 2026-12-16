@@ -18,8 +18,4 @@ tl.fromTo('.note-white', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.
 tl.fromTo('.note-trail', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.65 }, 2.85);
 
 /* 모션 줄이기 */
-const reduce = window.matchMedia('(prefers-reduced-motion: reduce)'); /* 기기에서 '동작 줄이기'를 켰는지 확인 */
-
-if (reduce.matches) {
-  tl.progress(1); /* 모션 없이 마지막 화면을 바로 보여줌 */
-}
+reduceMotion();
