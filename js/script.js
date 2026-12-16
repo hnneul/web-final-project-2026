@@ -12,6 +12,15 @@ menuBtn.addEventListener('click', function () {
   }
 });
 
+const gnbLinks = document.querySelectorAll('.gnb a');
+
+gnbLinks.forEach(function (link) {
+  link.addEventListener('click', function () {
+    gnb.classList.remove('open');
+    menuBtn.textContent = '☰';
+  });
+});
+
 /* 다크 모드 */
 const themeBtn = document.querySelector('.theme-btn');
 const body = document.querySelector('body');
