@@ -7,6 +7,7 @@
   --line: #dadcd4;     /* 선 */
   --accent: #3d493a;   /* 버튼 */
   --on-accent: #ffffff; /* 버튼 글자 */
+  --error: #b91c1c;    /* 에러 */
 }
 
 /* 다크 모드 */
@@ -18,6 +19,7 @@ body.dark-mode {
   --line: #3a3f38;
   --accent: #c9d3c4;
   --on-accent: #1f231e;
+  --error: #f87171;
 }
 
 /* 공통 */
@@ -459,12 +461,12 @@ body.dark-mode .theme-btn::after {
 .msg {
   display: none;
   font-size: 11px;
-  color: #ef4444;
+  color: var(--error);
 }
 
 .error input,
 .error textarea {
-  border-color: #ef4444;
+  border-color: var(--error);
 }
 
 .error .msg {
