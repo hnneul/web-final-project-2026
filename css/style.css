@@ -352,25 +352,9 @@ body.dark-mode .theme-btn::after {
   padding: 86px 96px 72px;
 }
 
-.contact-intro .label {
-  font-size: 11px;
-  letter-spacing: 2px;
-}
-
-.contact-title {
-  font-family: "Lora", serif;
-  font-size: 62px;
-  font-weight: 400;
-  line-height: 1.2;
-}
-
-.contact-intro .desc {
-  font-size: 15px;
-}
-
-.contact-title,
 .contact-intro .desc {
   margin-top: 20px;
+  font-size: 15px;
 }
 
 .contact {
@@ -389,7 +373,7 @@ body.dark-mode .theme-btn::after {
   object-fit: cover;
 }
 
-.studio h3 {
+.studio h2 {
   font-size: 12px;
   font-weight: 400;
 }
@@ -399,7 +383,7 @@ body.dark-mode .theme-btn::after {
   color: var(--muted);
 }
 
-.studio h3,
+.studio h2,
 .studio p {
   margin-top: 22px;
 }
@@ -787,17 +771,9 @@ body.dark-mode .theme-btn::after {
     padding: 40px 24px 36px;
   }
 
-  .contact-title {
-    font-size: 36px;
-  }
-
-  .contact-intro .desc {
-    font-size: 14px;
-  }
-
-  .contact-title,
   .contact-intro .desc {
     margin-top: 16px;
+    font-size: 14px;
   }
 
   .contact {
