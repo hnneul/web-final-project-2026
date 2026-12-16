@@ -248,10 +248,6 @@ body.dark-mode .theme-btn::after {
   line-height: 1.25;
 }
 
-.scent .label {
-  font-size: 11px;
-}
-
 .scent .title {
   margin-top: 24px;
   font-family: "Lora", serif;
@@ -318,11 +314,6 @@ body.dark-mode .theme-btn::after {
 
 .gift-info {
   width: 480px;
-}
-
-.gift .label {
-  font-size: 11px;
-  letter-spacing: 1.5px;
 }
 
 .gift-title {
@@ -724,10 +715,6 @@ body.dark-mode .theme-btn::after {
   /* 시그니처 향 */
   .scent {
     padding: 40px 24px;
-  }
-
-  .scent .label {
-    font-size: 10px;
   }
 
   .scent .title {
