@@ -1,0 +1,817 @@
+/* 색상 변수 */
+:root {
+  --paper: #faf9f6;    /* 배경 */
+  --soft: #efeee9;     /* 연한 배경 (푸터) */
+  --ink: #242923;      /* 기본 글자 */
+  --muted: #72756e;    /* 보조 글자 */
+  --line: #dadcd4;     /* 선 */
+  --accent: #3d493a;   /* 버튼 */
+  --on-accent: #ffffff; /* 버튼 글자 */
+  --error: #b91c1c;    /* 에러 */
+}
+
+/* 다크 모드 */
+body.dark-mode {
+  --paper: #1f231e;
+  --soft: #2a2f29;
+  --ink: #eceee8;
+  --muted: #a3a69e;
+  --line: #3a3f38;
+  --accent: #c9d3c4;
+  --on-accent: #1f231e;
+  --error: #f87171;
+}
+
+/* 공통 */
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  line-height: 1.7;
+  color: var(--ink);
+  background-color: var(--paper);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 190px;
+  height: 48px;
+  font-size: 13px;
+  color: var(--on-accent);
+  background-color: var(--accent);
+  transition: opacity 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* 헤더 */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 88px;
+  padding: 0 96px 0 24px;
+  background-color: var(--paper);
+  transition: background-color 0.3s;
+}
+
+.logo {
+  flex: 1;
+}
+
+.logo img {
+  width: 76px;
+}
+
+.menu-btn {
+  display: none;
+}
+
+.gnb ul {
+  display: flex;
+  gap: 40px;
+}
+
+.gnb a {
+  font-size: 12px;
+  transition: color 0.3s;
+}
+
+.gnb a:hover {
+  color: var(--muted);
+}
+
+/* 다크 모드 스위치 */
+.theme {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.theme-btn {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: 12px;
+  font-size: 0; /* 버튼 글자는 숨기고 스위치 모양만 보여줌 */
+  background-color: var(--line);
+}
+
+.theme-btn::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  transition: transform 0.3s;
+}
+
+body.dark-mode .theme-btn {
+  background-color: var(--accent);
+}
+
+body.dark-mode .theme-btn::after {
+  transform: translateX(20px);
+}
+
+/* 푸터 */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 48px 96px;
+  color: var(--muted);
+  background-color: var(--soft);
+  transition: background-color 0.3s;
+}
+
+.footer-brand {
+  width: 440px;
+  font-size: 13px;
+}
+
+.footer-brand img {
+  width: 112px;
+}
+
+.footer-brand p {
+  margin-top: 12px;
+}
+
+.copyright {
+  font-size: 10px;
+}
+
+.footer-info {
+  width: 560px;
+  font-size: 12px;
+}
+
+.footer-title {
+  margin-bottom: 14px;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+}
+
+/* 히어로 */
+.hero {
+  display: flex; /* 모바일에서 내용을 세로 가운데 정렬 */
+  flex-direction: column;
+  gap: 28px;
+  height: 750px;
+  padding: 120px 96px 0;
+  color: #242923;
+  background: url(../images/hero.png) no-repeat center / cover;
+}
+
+.hero-label {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+}
+
+.hero-title {
+  font-family: "Lora", serif;
+  font-size: 94px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.hero-text {
+  font-size: 22px;
+}
+
+/* 섹션 공통 */
+.label {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.title {
+  margin-top: 10px;
+  font-size: 36px;
+  font-weight: 400;
+}
+
+/* 원데이 클래스 */
+.oneday {
+  padding: 88px 96px;
+}
+
+.oneday-img {
+  width: 100%;
+  height: 468px;
+  margin-top: 40px;
+  object-fit: cover;
+}
+
+.oneday-steps {
+  display: flex;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.oneday-steps li {
+  flex: 1;
+}
+
+.oneday-steps h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.oneday-steps p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.oneday-booking {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 36px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* 시그니처 향 */
+.scent {
+  padding: 80px 96px;
+  line-height: 1.25;
+}
+
+.scent .title {
+  margin-top: 24px;
+  font-family: "Lora", serif;
+  font-size: 48px;
+}
+
+.desc {
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.scent .desc,
+.scent-list {
+  margin-top: 24px;
+}
+
+.scent-list {
+  display: flex;
+  gap: 24px;
+}
+
+.scent-card {
+  display: flex; /* 줄 안에 놓이는 링크까지 세로로 쌓음 */
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.scent-card img {
+  width: 100%;
+  height: 390px;
+  object-fit: contain;
+}
+
+.scent-card h3 {
+  font-family: "Lora", serif;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.scent-card p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.scent-link {
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+/* 선물 세트 */
+.gift {
+  display: flex;
+  align-items: center;
+  gap: 126px;
+  padding: 120px 96px;
+}
+
+.gift-img {
+  width: 590px;
+  height: 570px;
+  object-fit: cover;
+}
+
+.gift-info {
+  width: 480px;
+}
+
+.gift-title {
+  font-family: "Lora", serif;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.gift-sub {
+  font-size: 21px;
+}
+
+.gift-desc {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.gift-option {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.gift-title,
+.gift-sub,
+.gift-desc,
+.gift-option,
+.gift-info .btn {
+  margin-top: 28px;
+}
+
+/* 문의하기 */
+.contact-intro {
+  padding: 86px 96px 72px;
+}
+
+.contact-intro .desc {
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+.contact {
+  display: flex;
+  gap: 228px;
+  padding: 0 96px 96px;
+}
+
+.studio {
+  width: 460px;
+}
+
+.studio img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+}
+
+.studio h2 {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.studio p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.studio h2,
+.studio p {
+  margin-top: 22px;
+}
+
+/* 문의 폼 */
+.contact-form {
+  width: 560px;
+}
+
+.type-field {
+  border: none;
+}
+
+.type-field legend,
+.field label {
+  font-size: 12px;
+}
+
+.type-list {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.type-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 176px;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.field {
+  display: flex; /* label과 input을 세로로 쌓고 input을 칸 너비에 맞춤 */
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field input,
+.field textarea {
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+  background-color: var(--paper);
+}
+
+.field input {
+  height: 52px;
+}
+
+.field textarea {
+  height: 160px;
+  padding-top: 14px;
+}
+
+.msg {
+  display: none;
+  font-size: 11px;
+  color: var(--error);
+}
+
+.error input,
+.error textarea {
+  border-color: var(--error);
+}
+
+.error .msg {
+  display: block;
+}
+
+.form-note {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.field,
+.form-note,
+.submit-btn {
+  margin-top: 26px;
+}
+
+/* 문의 완료 모달 */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 100;
+}
+
+.modal.open {
+  display: flex;
+}
+
+.modal-box {
+  position: relative;
+  width: 90%;
+  max-width: 480px;
+  padding: 32px;
+  background: var(--paper);
+  border-radius: 16px;
+}
+
+.modal-box h2 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.modal-box p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 20px;
+}
+
+/* 반응형 : 태블릿 */
+@media (max-width: 1439px) {
+  .header {
+    padding: 0 48px 0 24px;
+  }
+
+  .hero {
+    height: 600px;
+    padding: 120px 48px 0;
+  }
+
+  .hero-title {
+    font-size: 72px;
+  }
+
+  .oneday,
+  .scent {
+    padding: 80px 48px;
+  }
+
+  .scent-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gift {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 48px;
+    padding: 80px 48px;
+  }
+
+  .gift-img {
+    width: 100%;
+    height: 440px;
+  }
+
+  .gift-info {
+    width: 100%;
+  }
+
+  .contact-intro {
+    padding: 72px 48px;
+  }
+
+  .contact {
+    flex-direction: column;
+    gap: 48px;
+    padding: 0 48px 80px;
+  }
+
+  .studio,
+  .contact-form {
+    width: 100%;
+  }
+
+  .type-item {
+    width: 100%;
+  }
+
+  .footer {
+    gap: 48px;
+    padding: 48px;
+  }
+
+  .footer-brand,
+  .footer-info {
+    flex: 1;
+  }
+}
+
+/* 반응형 : 모바일 */
+@media (max-width: 767px) {
+  /* 헤더 */
+  .header {
+    gap: 16px;
+    height: 72px;
+    padding: 0 24px 0 16px;
+  }
+
+  .logo img {
+    width: 68px;
+  }
+
+  .menu-btn {
+    display: block;
+    width: 44px;
+    height: 44px;
+    padding-bottom: 6px;
+    font-size: 22px;
+    line-height: 1;
+  }
+
+  .gnb {
+    display: none;
+  }
+
+  /* 메뉴 열림 */
+  .gnb.open {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 24px 24px 32px;
+    background-color: var(--paper);
+  }
+
+  .gnb ul {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .gnb a {
+    font-size: 18px;
+  }
+
+  .theme {
+    font-size: 11px;
+  }
+
+  /* 히어로 */
+  .hero {
+    justify-content: center;
+    gap: 8px;
+    height: 260px;
+    padding: 20px 24px;
+  }
+
+  .hero-label {
+    font-size: 9px;
+  }
+
+  .hero-title {
+    font-size: 20px;
+    line-height: 1.15;
+  }
+
+  .hero-text {
+    font-size: 11px;
+  }
+
+  .hero .btn {
+    width: 132px;
+    height: 28px;
+    font-size: 9px;
+  }
+
+  /* 원데이 클래스 */
+  .oneday {
+    padding: 48px 24px;
+  }
+
+  .label {
+    font-size: 12px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .oneday-img {
+    height: 228px;
+    margin-top: 28px;
+  }
+
+  .oneday-steps {
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 28px;
+  }
+
+  .oneday-booking {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    margin-top: 28px;
+    font-size: 13px;
+  }
+
+  .oneday-booking .btn {
+    width: 100%;
+  }
+
+  /* 시그니처 향 */
+  .scent {
+    padding: 40px 24px;
+  }
+
+  .scent .title {
+    font-size: 34px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+
+  .scent-list {
+    gap: 16px;
+  }
+
+  .scent-card {
+    gap: 10px;
+  }
+
+  .scent-card img {
+    height: 235px;
+  }
+
+  .scent-card h3 {
+    font-size: 24px;
+  }
+
+  .scent-card p,
+  .scent-link {
+    font-size: 12px;
+  }
+
+  /* 선물 세트 */
+  .gift {
+    gap: 20px;
+    padding: 48px 24px;
+  }
+
+  .gift-img {
+    height: 250px;
+  }
+
+  .gift-title,
+  .gift-sub,
+  .gift-desc,
+  .gift-option,
+  .gift-info .btn {
+    margin-top: 20px;
+  }
+
+  .gift-title {
+    font-size: 36px;
+  }
+
+  .gift-sub {
+    font-size: 18px;
+  }
+
+  .gift-desc {
+    font-size: 13px;
+  }
+
+  .gift-option {
+    font-size: 11px;
+  }
+
+  /* 문의하기 */
+  .contact-intro {
+    padding: 40px 24px 36px;
+  }
+
+  .contact-intro .desc {
+    margin-top: 16px;
+    font-size: 14px;
+  }
+
+  .contact {
+    padding: 0 24px 48px;
+  }
+
+  .studio {
+    display: none;
+  }
+
+  .field,
+  .form-note,
+  .submit-btn {
+    margin-top: 24px;
+  }
+
+  .type-list {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* 푸터 */
+  .footer {
+    flex-direction: column;
+    gap: 16px;
+    padding: 28px 24px;
+  }
+
+  .footer-brand,
+  .footer-info {
+    width: 100%;
+  }
+
+  .footer-brand img {
+    width: 96px;
+  }
+
+  .footer-info {
+    font-size: 11px;
+  }
+}

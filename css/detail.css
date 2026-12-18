@@ -1,0 +1,437 @@
+/* 향 상세 페이지에서만 쓰는 스타일이라 style.css와 분리 */
+
+/* 향 상세 */
+.detail {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  padding: 64px 96px;
+}
+
+/* 장면 */
+.detail-scene {
+  position: relative;
+  flex-shrink: 0;
+  width: 720px;
+  height: 540px;
+  overflow: hidden;
+}
+
+.detail-scene img {
+  position: absolute;
+}
+
+.item {
+  opacity: 0;
+}
+
+/* Floral 재료 위치 */
+.rose-01 {
+  left: 12.5%;
+  top: 7.78%;
+  width: 26.39%;
+}
+
+.jasmine {
+  left: 65.28%;
+  top: 7.04%;
+  width: 26.39%;
+}
+
+.rose-02 {
+  left: 65%;
+  top: 59.81%;
+  width: 26.39%;
+}
+
+.petal-01 {
+  left: 13.19%;
+  top: 41.85%;
+  width: 8.61%;
+}
+
+.petal-02 {
+  left: 20.83%;
+  top: 52.04%;
+  width: 9.44%;
+}
+
+.petal-03 {
+  left: 10.42%;
+  top: 61.85%;
+  width: 9.03%;
+}
+
+.petal-04 {
+  left: 29.17%;
+  top: 73.15%;
+  width: 8.61%;
+}
+
+.petal-05 {
+  left: 78.47%;
+  top: 42.78%;
+  width: 9.03%;
+}
+
+.petal-06 {
+  left: 72.22%;
+  top: 52.41%;
+  width: 8.06%;
+}
+
+.petal-07 {
+  left: 15.56%;
+  top: 76.67%;
+  width: 8.06%;
+}
+
+.petal-08 {
+  left: 22.92%;
+  top: 84.81%;
+  width: 8.33%;
+}
+
+.petal-09 {
+  left: 35.42%;
+  top: 86.48%;
+  width: 7.64%;
+}
+
+.petal-10 {
+  left: 53.06%;
+  top: 5.19%;
+  width: 6.94%;
+}
+
+.bottle {
+  left: 11.39%;
+  top: 6.48%;
+  width: 78.22%;
+}
+
+/* Woody 재료 위치 */
+.wood-01 {
+  left: 10.2%;
+  top: 5.56%;
+  width: 27.66%;
+}
+
+.driftwood-01 {
+  left: 67.08%;
+  top: 7.04%;
+  width: 22.85%;
+}
+
+.vetiver-01 {
+  left: 66.67%;
+  top: 59.26%;
+  width: 27.54%;
+}
+
+.sandalwood-01 {
+  left: 9.48%;
+  top: 42.78%;
+  width: 13.25%;
+}
+
+.sandalwood-02 {
+  left: 13.22%;
+  top: 60.28%;
+  width: 12.93%;
+}
+
+.cardamom-01 {
+  left: 52.78%;
+  top: 4.07%;
+  width: 8.89%;
+}
+
+.cardamom-02 {
+  left: 35.42%;
+  top: 87.96%;
+  width: 8.89%;
+}
+
+.cardamom-03 {
+  left: 78.47%;
+  top: 43.52%;
+  width: 7.71%;
+}
+
+.chip-01 {
+  left: 22.67%;
+  top: 53.84%;
+  width: 8.13%;
+}
+
+.chip-02 {
+  left: 11.79%;
+  top: 79.63%;
+  width: 7.95%;
+}
+
+.cardamom-04 {
+  left: 28.47%;
+  top: 73.15%;
+  width: 8.47%;
+}
+
+.chip-03 {
+  left: 71.53%;
+  top: 52.78%;
+  width: 9.72%;
+}
+
+/* Citrus 재료 위치 */
+.lemon-01 {
+  left: 9.03%;
+  top: 6.77%;
+  width: 27.78%;
+}
+
+.orange-01 {
+  left: 65.28%;
+  top: 60.64%;
+  width: 27.78%;
+}
+
+.leaf-01 {
+  left: 64.65%;
+  top: 5.42%;
+  width: 27.78%;
+}
+
+.orange-02 {
+  left: 10.36%;
+  top: 46.94%;
+  width: 9.15%;
+}
+
+.orange-03 {
+  left: 70.14%;
+  top: 50.37%;
+  width: 9.72%;
+}
+
+.peel-01 {
+  left: 9.86%;
+  top: 68.09%;
+  width: 13.89%;
+}
+
+.peel-02 {
+  left: 23.19%;
+  top: 81.75%;
+  width: 9.72%;
+}
+
+.leaf-02 {
+  left: 79.86%;
+  top: 41.11%;
+  width: 9.72%;
+}
+
+.leaf-03 {
+  left: 87.5%;
+  top: 50.37%;
+  width: 9.72%;
+}
+
+.seed-01 {
+  left: 53.47%;
+  top: 4.63%;
+  width: 7.15%;
+}
+
+.peel-03 {
+  left: 25.42%;
+  top: 49.49%;
+  width: 8.89%;
+}
+
+.orange-04 {
+  left: 35.42%;
+  top: 86.11%;
+  width: 9.72%;
+}
+
+/* Musk 재료 위치 */
+.cotton-01 {
+  left: 9.65%;
+  top: 4.54%;
+  width: 27.78%;
+}
+
+.flower-01 {
+  left: 66.23%;
+  top: 6.44%;
+  width: 24.48%;
+}
+
+.moss-01 {
+  left: 9.72%;
+  top: 61.11%;
+  width: 17.76%;
+}
+
+.bark-01 {
+  left: 81.25%;
+  top: 44.07%;
+  width: 12.81%;
+}
+
+.cotton-02 {
+  left: 64.48%;
+  top: 62.78%;
+  width: 27.08%;
+}
+
+.bark-02 {
+  left: 69.44%;
+  top: 50.37%;
+  width: 9.72%;
+}
+
+.herb-01 {
+  left: 8.91%;
+  top: 40.37%;
+  width: 9.46%;
+}
+
+.herb-02 {
+  left: 18.51%;
+  top: 45.56%;
+  width: 8.12%;
+}
+
+.flower-02 {
+  left: 53.47%;
+  top: 4.63%;
+  width: 7.99%;
+}
+
+.flower-03 {
+  left: 22.22%;
+  top: 87.04%;
+  width: 7.92%;
+}
+
+.moss-02 {
+  left: 34.03%;
+  top: 85.19%;
+  width: 9.72%;
+}
+
+.bark-03 {
+  left: 29.17%;
+  top: 73.15%;
+  width: 9.1%;
+}
+
+/* 향 설명 */
+.detail-info {
+  width: 464px;
+}
+
+.detail .label {
+  font-size: 11px;
+}
+
+.detail .title {
+  margin-top: 20px;
+  font-family: "Lora", serif;
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.detail-sub {
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+.detail .desc {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.note-list {
+  margin-top: 20px;
+}
+
+.note-list li {
+  opacity: 0;
+}
+
+.note-list li + li {
+  margin-top: 20px;
+}
+
+.note-list h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.note-list p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* 태블릿 */
+@media (max-width: 1439px) {
+  .detail {
+    flex-direction: column;
+    gap: 40px;
+    padding: 64px 48px;
+  }
+
+  .detail-scene {
+    width: 640px;
+    height: 480px;
+  }
+
+  .detail-info {
+    width: 640px;
+  }
+}
+
+/* 모바일 */
+@media (max-width: 767px) {
+  .detail {
+    gap: 20px;
+    padding: 24px 24px 40px;
+  }
+
+  .detail-scene {
+    width: 87vw;
+    height: 65.25vw;
+  }
+
+  .detail-info {
+    width: 100%;
+  }
+
+  .detail .title {
+    margin-top: 12px;
+    font-size: 34px;
+  }
+
+  .detail-sub {
+    margin-top: 12px;
+    font-size: 20px;
+  }
+
+  .detail .desc {
+    margin-top: 12px;
+  }
+
+  .note-list,
+  .note-list li + li {
+    margin-top: 12px;
+  }
+
+  .note-list h3 {
+    margin-bottom: 4px;
+  }
+}

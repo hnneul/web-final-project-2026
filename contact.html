@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="도도 스튜디오 원데이 클래스 예약과 선물 세트 상담을 위한 문의하기 페이지입니다.">
+  <title>문의하기 | DODO STUDIO</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+  <!-- [라이브러리] Flatpickr -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">
+      <a href="index.html"><img src="images/logo.png" alt="DODO STUDIO"></a>
+    </h1>
+
+    <nav class="gnb">
+      <ul>
+        <li><a href="index.html#oneday">원데이 클래스</a></li>
+        <li><a href="index.html#scent">시그니처 향</a></li>
+        <li><a href="index.html#gift">선물 세트</a></li>
+        <li><a href="contact.html">문의하기</a></li>
+      </ul>
+    </nav>
+
+    <div class="theme">
+      <span class="theme-label">다크 모드</span>
+      <button type="button" class="theme-btn">다크 모드 켜기</button>
+    </div>
+
+    <!-- aria-label: 기호만 있는 버튼을 화면 낭독기가 읽을 이름 -->
+    <button type="button" class="menu-btn" aria-label="전체 메뉴">☰</button>
+  </header>
+
+  <main>
+    <div class="contact-intro">
+      <p class="label">문의하기</p>
+      <p class="desc">클래스 예약과 선물 상담을 도와드립니다.</p>
+    </div>
+
+    <section class="contact">
+      <div class="studio">
+        <img src="images/hero.png" alt="디퓨저가 놓인 도도 스튜디오 공방 내부">
+        <h2>DODO STUDIO</h2>
+        <p>클래스는 예약제로 운영됩니다.<br>문의 확인 후 예약 가능한 시간을 안내해드립니다.</p>
+        <p>화–일 11:00–19:00 / 월요일 휴무<br>hello@dodostudio.example</p>
+      </div>
+
+      <form class="contact-form">
+        <fieldset class="type-field">
+          <legend>문의 유형 *</legend>
+          <div class="type-list">
+            <div class="type-item">
+              <input type="radio" id="type-class" name="type" value="class" checked>
+              <label for="type-class">클래스 예약</label>
+            </div>
+            <div class="type-item">
+              <input type="radio" id="type-gift" name="type" value="gift">
+              <label for="type-gift">선물 상담</label>
+            </div>
+            <div class="type-item">
+              <input type="radio" id="type-etc" name="type" value="etc">
+              <label for="type-etc">기타</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="name">이름 *</label>
+          <input type="text" id="name" name="name" placeholder="이름을 입력해 주세요">
+          <p class="msg">이름을 입력해 주세요.</p>
+        </div>
+
+        <div class="field email-field">
+          <label for="email">이메일 *</label>
+          <input type="email" id="email" name="email" placeholder="hello@example.com">
+          <p class="msg">올바른 이메일 형식으로 입력해 주세요.</p>
+        </div>
+
+        <div class="field">
+          <label for="date">희망 날짜 *</label>
+          <input type="text" id="date" name="date" placeholder="날짜를 선택해 주세요">
+          <p class="msg">희망 날짜를 선택해 주세요.</p>
+        </div>
+
+        <div class="field">
+          <label for="message">문의 내용 *</label>
+          <textarea id="message" name="message" rows="6" placeholder="희망 인원과 궁금한 점을 남겨주세요."></textarea>
+          <p class="msg">문의 내용을 입력해 주세요.</p>
+        </div>
+
+        <p class="form-note">입력한 정보는 문의 확인 용도로만 사용됩니다.</p>
+        <button type="button" class="btn submit-btn">문의 남기기</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="DODO STUDIO">
+      <p>향을 만들고, 일상을 채웁니다.</p>
+      <p class="copyright">© 2026 DODO STUDIO</p>
+    </div>
+    <!-- 연락처 정보를 나타내는 태그 -->
+    <address class="footer-info">
+      <p class="footer-title">STUDIO INFORMATION</p>
+      <p>서울시 마포구 연남로 12길 34, 2층 · 가상 브랜드</p>
+      <p>화–일 11:00–19:00 / 월요일 휴무</p>
+      <p>hello@dodostudio.example</p>
+    </address>
+  </footer>
+
+  <!-- 문의 완료 모달 -->
+  <div class="modal">
+    <div class="modal-box">
+      <!-- aria-label: 기호만 있는 버튼을 화면 낭독기가 읽을 이름 -->
+      <button type="button" class="close" aria-label="창 닫기">×</button>
+      <h2>문의가 접수되었습니다</h2>
+      <p>확인 후 남겨주신 이메일로 안내해드릴게요.</p>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+  <!-- [라이브러리] Flatpickr -->
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/ko.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
